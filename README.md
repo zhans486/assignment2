@@ -19,9 +19,6 @@ Vehicle (abstract)
 Driver (associated with Vehicle)
 ```
 
-### Overridden Methods
-- `startEngine()` and `stopEngine()`: Overridden in every concrete subclass to print behavior specific to that vehicle type.
-- `displayInfo()`: Overridden in subclasses using `super.displayInfo()` to append subtype-specific attributes (doors, fuel type, sidecar, cargo capacity, axles, battery capacity, trailer status).
 
 ### Access Modifiers
 - `private`: Used for subclass-specific fields (`doors`, `fuelType`, `hasSidecar`, `capacity`, `numAxles`, `batteryCapacityKwh`, `rangeKm`, `hasTrailer`) and `Driver` fields (`name`, `licenseNumber`) to enforce encapsulation.
