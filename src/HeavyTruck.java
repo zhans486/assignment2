@@ -15,17 +15,17 @@ public class HeavyTruck extends Truck {
         this.hasTrailer = hasTrailer;
     }
 
-    @Override
+    
     public void startEngine() {
         System.out.println("HeavyTruck (" + brand + ") turbo-diesel engine engaged. Trailer attached: " + (hasTrailer ? "Yes" : "No"));
     }
 
-    @Override
+    
     public void stopEngine() {
         System.out.println("HeavyTruck (" + brand + ") air brakes locked and engine shut down.");
     }
 
-    @Override
+    
     public void displayInfo() {
         super.displayInfo();
         System.out.println("Sub-type: HeavyTruck | Trailer Attached: " + (hasTrailer ? "Yes" : "No"));
