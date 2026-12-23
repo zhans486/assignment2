@@ -17,17 +17,17 @@ public class Car extends Vehicle {
         this.fuelType = (fuelType != null && !fuelType.isBlank()) ? fuelType : "Unknown";
     }
 
-    @Override
+    
     public void startEngine() {
         System.out.println("Car engine (" + brand + ", " + fuelType + ") started with a key ignition.");
     }
 
-    @Override
+ 
     public void stopEngine() {
         System.out.println("Car engine (" + brand + ") stopped.");
     }
 
-    @Override
+    
     public void displayInfo() {
         super.displayInfo();
         System.out.println("Type: Car | Doors: " + doors + " | Fuel: " + fuelType);
