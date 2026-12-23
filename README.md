@@ -39,4 +39,4 @@ Program output screenshot can be placed in `docs/screenshots/` after running `ja
 ## E. Reflection Section
 Using inheritance simplified the design by placing shared attributes (`brand`, `year`, `driver`) and common logic (`displayInfo()`, `assignDriver()`, `displayDriver()`) inside the abstract `Vehicle` superclass. This eliminated code duplication across `Car`, `Motorcycle`, `Truck`, and the multi-level subclasses (`ElectricCar`, `HeavyTruck`), while allowing all objects to be stored and processed uniformly inside a single `Vehicle[]` array.
 
-Method overriding enabled each subclass to customize engine startup, shutdown, and display output without changing the calling code in `Main`. Working with `protected` and default (package-private) access modifiers required careful attention to package boundaries: `protected` made superclass fields directly accessible to subclasses, whereas the default modifier restricted `driver` strictly to classes inside the same package, reinforcing the need for explicit getters, setters, and null checks when linking `Driver` and `Vehicle` objects.
+
