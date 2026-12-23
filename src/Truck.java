@@ -17,17 +17,15 @@ public class Truck extends Vehicle {
         this.numAxles = numAxles;
     }
 
-    @Override
+    
     public void startEngine() {
         System.out.println("Truck diesel engine (" + brand + ") started with heavy rumble.");
     }
 
-    @Override
     public void stopEngine() {
         System.out.println("Truck diesel engine (" + brand + ") shut down safely.");
     }
 
-    @Override
     public void displayInfo() {
         super.displayInfo();
         System.out.println("Type: Truck | Capacity: " + capacity + " tons | Axles: " + numAxles);
