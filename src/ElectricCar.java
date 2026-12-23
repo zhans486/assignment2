@@ -18,17 +18,17 @@ public class ElectricCar extends Car {
         this.rangeKm = rangeKm;
     }
 
-    @Override
+    
     public void startEngine() {
         System.out.println("ElectricCar (" + brand + ") powered on silently. Battery: " + batteryCapacityKwh + " kWh.");
     }
 
-    @Override
+    
     public void stopEngine() {
         System.out.println("ElectricCar (" + brand + ") powered off and entered standby mode.");
     }
 
-    @Override
+    
     public void displayInfo() {
         super.displayInfo();
         System.out.println("Battery Capacity: " + batteryCapacityKwh + " kWh | Estimated Range: " + rangeKm + " km");
