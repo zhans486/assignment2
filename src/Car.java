@@ -1,6 +1,4 @@
-/**
- * Represents a passenger car extending Vehicle.
- */
+
 public class Car extends Vehicle {
     private int doors;
     private String fuelType;
