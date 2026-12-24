@@ -1,11 +1,11 @@
 # Assignment 2: Vehicle Management System
 
 ## A. Project Overview
-The **Vehicle Management System** is a Java console application built to demonstrate core Object-Oriented Programming (OOP) principles: inheritance, abstraction, composition, and aggregation.
+The **Vehicle Management System** is a Java console application built to demonstrate core Object-Oriented Programming (OOP) principles: inheritance, abstraction, polymorphism, and aggregation.
 
 - **Abstraction:** The `Vehicle` abstract class defines a common contract (`startEngine()` and `stopEngine()`) while providing shared state (`brand`, `year`, `driver`) and concrete helper methods (`displayInfo()`, `displayDriver()`).
 - **Inheritance:** `Car`, `Motorcycle`, and `Truck` directly extend `Vehicle`. Multi-level inheritance is implemented through `ElectricCar` (extends `Car`) and `HeavyTruck` (extends `Truck`).
-- **Composition & Aggregation:** Each `Vehicle` holds a reference to a `Driver` object. Multiple vehicles can share the same `Driver` instance, demonstrating aggregation alongside null-safe handling.
+- **Aggregation:** Each `Vehicle` holds a reference to a `Driver` object. Multiple vehicles can share the same `Driver` instance, demonstrating aggregation alongside null-safe handling.
 
 ## B. Class Hierarchy
 ```text
