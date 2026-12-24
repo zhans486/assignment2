@@ -1,6 +1,4 @@
-/**
- * Represents a motorcycle extending Vehicle.
- */
+
 public class Motorcycle extends Vehicle {
     private boolean hasSidecar;
 
