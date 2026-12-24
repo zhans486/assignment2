@@ -1,7 +1,4 @@
-/**
- * Represents a heavy-duty multi-axle truck, demonstrating multi-level inheritance:
- * HeavyTruck -> Truck -> Vehicle.
- */
+
 public class HeavyTruck extends Truck {
     private boolean hasTrailer;
 
