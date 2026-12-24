@@ -1,7 +1,4 @@
-/**
- * Represents an electric car, demonstrating multi-level inheritance:
- * ElectricCar -> Car -> Vehicle.
- */
+
 public class ElectricCar extends Car {
     private double batteryCapacityKwh;
     private int rangeKm;
