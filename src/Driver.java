@@ -1,6 +1,4 @@
-/**
- * Represents a driver who can be associated with one or more vehicles.
- */
+
 public class Driver {
     private String name;
     private String licenseNumber;
