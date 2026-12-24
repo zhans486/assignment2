@@ -1,6 +1,4 @@
-/**
- * Represents a heavy truck extending Vehicle.
- */
+
 public class Truck extends Vehicle {
     private double capacity;
     private int numAxles;
