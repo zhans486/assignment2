@@ -1,10 +1,8 @@
-/**
- * Abstract superclass representing a generic vehicle.
- */
+
 public abstract class Vehicle {
     protected String brand;
     protected int year;
-    // Package-private (default) access to demonstrate default modifier usage within the package
+   
     Driver driver;
 
     public Vehicle(String brand, int year) {
